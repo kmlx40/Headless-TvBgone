@@ -7,7 +7,7 @@ Universal TV closing firmware with separate North America/Asia and Europe firmwa
 - Microcontroller of your choice
 - IR LED on GPIO 4 (GPIO 2 on esp8266)
 
-### Flash at https://keml4.github.io/Headless-TvBgone/.
+### Flash at https://kmlx40.github.io/Headless-TvBgone/
 (flasher only has 
 ESP32	
 ESP32-S2	
